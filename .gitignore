@@ -1,0 +1,5 @@
+/out/
+/target/
+*.class
+/estoque_devstore.txt
+/estoque_devstore.txt.tmp
